@@ -918,7 +918,7 @@ DEFINITIONS AND FORMULAS
 The Quadratic Formula
 The Discriminant
 
-The definition of a Quadratic Inequality
+The Definition of a Quadratic Inequality
 Solving Quadratic Inequalities
 Solving Systems of Quadratic Inequalities
 
@@ -974,7 +974,7 @@ Standard Form of a Polynomial
 
 Monomial, Binomial, Trinomial
 
-Linear, Quadratic, cubic, Quartic, quintic Polynomials 
+Linear, Quadratic, Cubic, Quartic, Quintic Polynomials 
 
 Graphs of Polynomials
 The behaviour of the "ends" of the Graph of a Polynomial
@@ -1341,7 +1341,7 @@ Double Angle Formulas (2)
 Power Reducing Formulas (2)
 
 The law of sines
-Angle-angle-side (AAS) and Angle-side-angle (ADA) Problems
+Angle-angle-side (AAS) and Angle-side-angle (ASA) Problems
 Side-side-angle (SSA) Problems
 Area Formula
 
